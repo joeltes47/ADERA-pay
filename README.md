@@ -2,7 +2,7 @@
 
 Non-custodial USDC escrow protocol on Solana built for peer-to-peer social commerce (Telegram, WhatsApp, Instagram) in Addis Ababa, featuring one-time SHA-256 Delivery QR release.
 
-- **Live Demo:** https://bolt.host
+- **Live Demo:** https://solana-escrow-web-ap-h83j.bolt.host
 - **Network:** Solana Devnet
 - **Program ID:** `8GzEXXpQXoZz1WnhqNkkWN9y8yTSifCcrfgmfSPUvwHD`
 
